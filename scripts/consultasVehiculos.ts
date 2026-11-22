@@ -31,7 +31,6 @@ async function ejecutarConsulta(titulo: string, consulta: Query) {
 const consulta1 = query(
   vehiculosRef,
   where("stock", ">", 0),
-  orderBy("stock"),
   orderBy("precio", "asc")
 );
 
@@ -40,7 +39,6 @@ const consulta2 = query(
   vehiculosRef,
   where("tipo", "==", "SUV"),
   where("stock", ">", 0),
-  orderBy("stock"),
   orderBy("precio", "asc")
 );
 

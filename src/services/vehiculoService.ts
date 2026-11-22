@@ -31,7 +31,7 @@ const ejecutar = async (consulta: Query): Promise<Vehiculo[]> => {
 
 // Query 1: available vehicles, cheapest first
 export const consulta1 = () =>
-  ejecutar(query(vehiculosRef, where('stock', '>', 0), orderBy('stock'), orderBy('precio', 'asc')))
+  ejecutar(query(vehiculosRef, where('stock', '>', 0), orderBy('precio', 'asc')))
 
 // Query 2: available SUVs, cheapest first
 export const consulta2 = () =>
@@ -40,7 +40,6 @@ export const consulta2 = () =>
       vehiculosRef,
       where('tipo', '==', 'SUV'),
       where('stock', '>', 0),
-      orderBy('stock'),
       orderBy('precio', 'asc')
     )
   )
