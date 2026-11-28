@@ -43,7 +43,7 @@ export const MARCAS = [
   'Volkswagen',
   'BMW',
 ]
-export const TIPOS = ['Sedan', 'SUV', 'Pickup', 'Hatchback']
+export const TIPOS = ['Sedan', 'SUV', 'Pickup', 'Hatchback','Deportivo']
 export const COMBUSTIBLES = ['Gasolina', 'Diésel', 'Híbrido', 'Eléctrico']
 
 // Access patterns the app resolves (each one is a Firestore query)

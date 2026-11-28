@@ -4,6 +4,7 @@ import {
   consulta2,
   consulta3,
   consulta4,
+  consulta5,
   type Vehiculo,
 } from '../services/vehiculoService'
 
@@ -12,6 +13,7 @@ const consultas = [
   { titulo: 'Consulta 2: SUV, stock > 0, precio ASC', ejecutar: consulta2 },
   { titulo: 'Consulta 3: precio 20000-40000, stock > 0', ejecutar: consulta3 },
   { titulo: 'Consulta 4: Sedan, año >= 2023, año DESC', ejecutar: consulta4 },
+  { titulo: 'Consulta 5', ejecutar: consulta5 },
 ]
 
 export const ConsultasVehiculos = () => {

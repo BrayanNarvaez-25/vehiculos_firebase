@@ -68,6 +68,15 @@ export const consulta4 = () =>
     )
   )
 
+export const consulta5 = () =>
+  ejecutar(
+    query(
+      vehiculosRef,
+      where('tipo', '==', 'Deportivo'),
+      where('stock', '>', 0)
+    )
+  )
+
 export const TAMANO_PAGINA = 10
 
 // Fetches one page of vehicles (10 docs) straight from Firestore.

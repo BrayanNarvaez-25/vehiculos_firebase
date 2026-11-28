@@ -7,7 +7,7 @@ interface Vehiculo {
   precio: number;
   stock: number;
   anio: number;
-  tipo: "Sedan" | "SUV" | "Pickup" | "Hatchback";
+  tipo: "Sedan" | "SUV" | "Pickup" | "Hatchback" |"Deportivo";
 }
 
 const vehiculos: Vehiculo[] = [
@@ -33,6 +33,10 @@ const vehiculos: Vehiculo[] = [
   { marca: "Kia", modelo: "Rio", precio: 16800, stock: 18, anio: 2021, tipo: "Hatchback" },
   { marca: "Suzuki", modelo: "Swift", precio: 17500, stock: 0, anio: 2020, tipo: "Hatchback" },
   { marca: "Mazda", modelo: "Mazda2", precio: 18900, stock: 13, anio: 2025, tipo: "Hatchback" },
+  { marca: "Mazda", modelo: "Mazda2", precio: 18900, stock: 13, anio: 2025, tipo: "Deportivo" },
+  { marca: "Mazda", modelo: "Mazda2", precio: 18900, stock: 13, anio: 2025, tipo: "Deportivo" },
+  { marca: "Mazda", modelo: "Mazda2", precio: 18900, stock: 13, anio: 2025, tipo: "Deportivo" },
+  { marca: "Mazda", modelo: "Mazda2", precio: 18900, stock: 13, anio: 2025, tipo: "Deportivo" },
 ];
 
 async function generarVehiculos() {
