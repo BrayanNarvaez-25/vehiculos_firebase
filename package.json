@@ -8,9 +8,6 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "generar": "tsx scripts/generarVehiculos.ts",
-    "consultas": "tsx scripts/consultasVehiculos.ts",
-    "completar": "tsx scripts/completarVehiculos.ts",
     "seed": "tsx scripts/seed.ts"
   },
   "dependencies": {
